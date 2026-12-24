@@ -1,0 +1,57 @@
+# License Agreement for Large File Workbench
+
+## 1. General Terms
+This plugin ("Large File Workbench") is developed and distributed by Denys Vasylenko under the terms described in this agreement.
+
+By using this plugin, you agree to the terms of this license. If you do not agree, you must uninstall and stop using the plugin.
+
+## 2. Ownership and Rights
+The source code, documentation, and all related materials for this plugin are the property of Denys Vasylenko. All rights are reserved.
+
+You may not:
+- Modify, decompile, or reverse-engineer this plugin.
+- Distribute or resell the plugin without prior written consent from Denys Vasylenko.
+
+## 3. JetBrains Marketplace Licensing
+This plugin uses JetBrains Marketplace Licensing for subscription management of Large File Workbench Pro features (while core read-only large-file viewing, search, and structural browsing features remain permanently free). Users are required to adhere to the terms of the JetBrains [Marketplace User Agreement](https://plugins.jetbrains.com/legal/terms-of-use).
+
+## 4. Free Tier and Trial Period
+Core Large File Workbench features are permanently free. Large File Workbench Pro offers a 30-day trial period. After the trial period expires, a valid subscription is required to continue using Large File Workbench Pro features.
+
+## 5. Liability Disclaimer
+This plugin is provided "as is" without any warranty of any kind. Denys Vasylenko is not responsible for any damages or losses resulting from the use of this plugin.
+
+## 6. Third-Party Libraries
+This plugin uses the following third-party libraries and platform components:
+
+1. Kotlin Standard Library (https://kotlinlang.org)
+   Licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+2. JetBrains IntelliJ Platform SDK (https://github.com/JetBrains/intellij-community)
+   Licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+3. JSch (https://github.com/mwiede/jsch)
+   Licensed under the BSD-style license (https://github.com/mwiede/jsch/blob/master/LICENSE.txt).
+
+## 7. Contact Information
+For inquiries, please contact connectflow.plugins@gmail.com.
+
+## 8. Privacy Policy
+Large File Workbench respects your privacy and ensures that your data is handled responsibly.
+
+1. **Local Data Storage**
+   This plugin stores user preferences, bookmarks, saved search queries, session metadata, non-sensitive SSH connection profiles, and bounded local chunk/line-offset caches strictly locally in your JetBrains IDE configuration and cache directories. SSH passwords and key passphrases are resolved only at runtime from JetBrains IDE SSH Configurations or your SSH agent and are never persisted by the plugin. Sensitive file contents are never persisted to settings or transmitted to third-party servers.
+
+2. **Data Security**
+   All file operations are strictly read-only, and SQL dump inspection never executes SQL statements. When using Remote SSH/SFTP access, the plugin connects directly only to the SSH servers you explicitly configure and does not collect, track, or monitor any of your personal or usage data.
+
+3. **User Responsibility**
+   You are responsible for managing your SSH keys, passphrases, and server access permissions, following your organization's security policies, and maintaining the security of your local machine.
+
+4. **No Telemetry or Data Transmission**
+   This plugin does not include telemetry or automatic analytics transmission features. Any local or remote files, logs, dumps, or search results you inspect remain strictly between your IDE and the target servers you configure.
+
+## 9. Assets and Icons
+All custom SVG icons and UI vector graphics included in Large File Workbench were created specifically for this plugin and are the property of Denys Vasylenko.
+
+Copyright © 2026 Denys Vasylenko. All rights reserved.
