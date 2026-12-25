@@ -1,0 +1,71 @@
+# License Agreement for Messaging Workbench
+
+## 1. General Terms
+This plugin ("Messaging Workbench") is developed and distributed by Denys Vasylenko under the terms described in this agreement.
+
+By using this plugin, you agree to the terms of this license. If you do not agree, you must uninstall and stop using the plugin.
+
+## 2. Ownership and Rights
+The source code, documentation, and all related materials for this plugin are the property of Denys Vasylenko. All rights are reserved.
+
+You may not:
+- Modify, decompile, or reverse-engineer this plugin.
+- Distribute or resell the plugin without prior written consent from Denys Vasylenko.
+
+## 3. JetBrains Marketplace Licensing
+This plugin uses JetBrains Marketplace Licensing for subscription management of Messaging Workbench Pro features. Users are required to adhere to the terms of the JetBrains [Marketplace User Agreement](https://plugins.jetbrains.com/legal/terms-of-use).
+
+## 4. Freemium Licensing Model
+Messaging Workbench is distributed under a freemium model:
+- **Free Tier:** Core broker management, inspection, publishing, consuming, diagnostics, and SSH/TLS connection capabilities for RabbitMQ, Apache Kafka, and Redis Streams are permanently free to use.
+- **Messaging Workbench Pro:** Advanced features (such as Visual Topology Explorer, Message Diff, Pop-Out Payload Inspector, JSONPath/Regex filtering, RabbitMQ Routing Simulator, Kafka Offset Reset, Schema Registry & Kafka Connect integration, Batch Recovery/XAUTOCLAIM, Messaging Test Lab, and Historical Metrics) require an active Messaging Workbench Pro subscription.
+
+## 5. Liability Disclaimer
+This plugin is provided "as is" without any warranty of any kind. Denys Vasylenko is not responsible for any damages or losses resulting from the use of this plugin.
+
+## 6. Third-Party Libraries
+This plugin uses the following third-party libraries and platform components:
+
+1. Kotlin Standard Library (https://kotlinlang.org)
+   Licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+2. JetBrains IntelliJ Platform SDK (https://github.com/JetBrains/intellij-community)
+   Licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+3. RabbitMQ Java Client (`com.rabbitmq:amqp-client`, https://github.com/rabbitmq/rabbitmq-java-client)
+   Dual-licensed under the Apache License 2.0 and the Mozilla Public License 2.0.
+
+4. Apache Kafka Clients (`org.apache.kafka:kafka-clients`, https://kafka.apache.org)
+   Licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+5. Lettuce Core (`io.lettuce:lettuce-core`, https://lettuce.io)
+   Licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+6. Google Gson (`com.google.code.gson:gson`, https://github.com/google/gson)
+   Licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+7. JSch (`com.github.mwiede:jsch`, https://github.com/mwiede/jsch)
+   Licensed under the BSD 3-Clause License.
+
+## 7. Contact Information
+For inquiries, please contact connectflow.plugins@gmail.com.
+
+## 8. Privacy Policy
+Messaging Workbench respects your privacy and ensures that your data is handled responsibly.
+
+1. **Local Data Storage**
+   This plugin allows users to configure broker connection profiles (RabbitMQ, Kafka, Redis Streams), TLS/SSL certificates, SSH tunnel settings, and test scenarios. Sensitive credentials and secrets (broker passwords, SASL passwords, TLS keystore/truststore passwords, and SSH passwords/passphrases) are stored locally via IntelliJ PasswordSafe, while non-sensitive connection profiles, snapshots, test scenarios, and local metric samples are stored locally in your IDE configuration and system directories. They are never transmitted, shared, or sent to any third-party servers.
+
+2. **Data Security**
+   All sensitive data is stored securely within your JetBrains IDE configuration and credential store, and secrets are redacted in logs and error reports. The plugin communicates directly only with the message brokers, SSH bastions, Schema Registry, and Kafka Connect endpoints you explicitly configure.
+
+3. **User Responsibility**
+   You are responsible for managing access permissions and credentials for your broker environments, following your organization's production safety policies, and maintaining the security of your local machine.
+
+4. **No Telemetry or Data Transmission**
+   This plugin does not include telemetry or automatic analytics transmission features. Any messages, payloads, metrics, or diagnostic findings you inspect remain strictly between your IDE and the target servers you configure.
+
+## 9. Assets and Icons
+All custom SVG icons and UI vector graphics included in Messaging Workbench were created specifically for this plugin and are the property of Denys Vasylenko.
+
+Copyright © 2026 Denys Vasylenko. All rights reserved.
